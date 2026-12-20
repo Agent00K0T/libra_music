@@ -16,7 +16,9 @@
 </div>
 
 <p align="center">
-  <img src=".github/images/desktop.png" alt="Libra Music player" width="380">
+  <img src=".github/images/desktop.png" alt="Libra Music player" width="320">
+  &nbsp;&nbsp;
+  <img src=".github/images/desktop-2.png" alt="Libra Music favorites" width="320">
 </p>
 
 > Проект создан с помощью ИИ («навайбкоден») в первую очередь для личного пользования. Используйте на свой страх и риск — баги и неровности возможны.
