@@ -15,6 +15,10 @@
 
 </div>
 
+<p align="center">
+  <img src=".github/images/desktop.png" alt="Libra Music player" width="380">
+</p>
+
 > This project was vibe-coded with AI primarily for personal use. Use it at your own risk — rough edges and bugs are possible.
 
 ```
