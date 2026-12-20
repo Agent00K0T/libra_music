@@ -1,0 +1,21 @@
+{
+    acme_ca https://acme-v02.api.letsencrypt.org/directory
+}
+
+{$LIBRA_PUBLIC_DOMAIN} {
+    # Let's Encrypt выдаёт сертификаты IP только с коротким сроком; Caddy продлевает их автоматически.
+    tls {
+        issuer acme https://acme-v02.api.letsencrypt.org/directory {
+            profile shortlived
+        }
+    }
+    handle /api/* {
+        reverse_proxy libra-core:4534
+    }
+    handle /rest/* {
+        reverse_proxy navidrome:4533
+    }
+    handle {
+        respond 404
+    }
+}

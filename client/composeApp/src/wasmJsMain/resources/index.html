@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Libra Music</title>
+    <meta name="theme-color" content="#1d1b20">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <style>
+        html, body, #app { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+        /* фон только у html: фон body закрыл бы видео, которое лежит под холстом */
+        html { background: #141218; }
+        #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+                   color: #cac4d0; font: 500 15px system-ui, sans-serif; letter-spacing: .02em; }
+    </style>
+    <script type="application/javascript" src="libra.js?v=2"></script>
+</head>
+<body>
+<!-- Compose создаёт в #app свою теневую область: всё содержимое #app (надпись) при этом исчезает само.
+     В самом body теневой области быть не должно, иначе не отобразится видео обложек: оно лежит в body. -->
+<div id="app"><div id="loading">Libra Music загружается…</div></div>
+</body>
+</html>

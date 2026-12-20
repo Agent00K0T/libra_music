@@ -1,0 +1,28 @@
+Copyright notices found in zlib files referenced by the Skia build.
+These notices supplement the zlib and Chromium licenses.
+
+Copyright (C) 1995-2003, 2010 Mark Adler
+Copyright (C) 1995-2003, 2010, 2014, 2016 Jean-loup Gailly, Mark Adler
+Copyright (C) 1995-2005, 2010 Mark Adler
+Copyright (C) 1995-2005, 2014, 2016 Jean-loup Gailly, Mark Adler
+Copyright (C) 1995-2011, 2016 Mark Adler
+Copyright (C) 1995-2016 Jean-loup Gailly, Mark Adler
+Copyright (C) 1995-2017 Jean-loup Gailly
+Copyright (C) 1995-2017 Mark Adler
+Copyright (C) 1995-2018 Jean-loup Gailly
+Copyright (C) 1995-2019 Mark Adler
+Copyright (C) 1995-2021 Jean-loup Gailly
+Copyright (C) 1995-2022 Jean-loup Gailly, Mark Adler
+Copyright (C) 1995-2022 Mark Adler
+Copyright (C) 1995-2023 Jean-loup Gailly and Mark Adler
+Copyright (C) 1995-2023 Mark Adler
+Copyright (C) 2004, 2010 Mark Adler
+Copyright (C) 2004-2017 Mark Adler
+Copyright (C) 2004-2019 Mark Adler
+Copyright (C) 2013 Intel Corporation. All rights reserved.
+Copyright (C) 2017 ARM, Inc.
+Copyright 2017 The Chromium Authors
+Copyright 2018 The Chromium Authors
+Copyright 2019 The Chromium Authors
+Copyright 2022 The Chromium Authors
+Copyright 2023 The Chromium Authors

@@ -1,0 +1,23 @@
+[
+  {"name": "health", "path": "/api/health"},
+  {"name": "login-wrong-password", "method": "POST", "path": "/api/auth/login",
+   "json": {"username": "{{env:LIBRA_USER}}", "password": "definitely-wrong"}},
+  {"name": "login-bad-body", "method": "POST", "path": "/api/auth/login", "json": {"username": "x"}},
+  {"name": "login", "method": "POST", "path": "/api/auth/login",
+   "json": {"username": "{{env:LIBRA_USER}}", "password": "{{env:LIBRA_PASSWORD}}", "device": "golden"},
+   "capture": {"token": "token"}},
+  {"name": "me", "path": "/api/auth/me", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "me-query-token", "path": "/api/auth/me?token={{token}}"},
+  {"name": "me-no-token", "path": "/api/auth/me"},
+  {"name": "unknown-route", "path": "/api/definitely-not-here"},
+
+  {"name": "library-version", "path": "/api/library/version", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "settings", "path": "/api/settings", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "stats", "path": "/api/stats", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "history", "path": "/api/history", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "trash", "path": "/api/trash", "headers": {"Authorization": "Bearer {{token}}"}},
+  {"name": "downloads", "path": "/api/downloads", "headers": {"Authorization": "Bearer {{token}}"}},
+
+  {"name": "logout", "method": "POST", "path": "/api/auth/logout", "headers": {"Authorization": "Bearer {{token}}"}, "mutating": true},
+  {"name": "me-after-logout", "path": "/api/auth/me", "headers": {"Authorization": "Bearer {{token}}"}, "mutating": true}
+]

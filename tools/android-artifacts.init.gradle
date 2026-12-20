@@ -1,0 +1,11 @@
+// Список фактически разрешённых архивов Android для проверки уведомлений.
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.project(':composeApp')
+    app.tasks.register('listReleaseLicenseArtifacts') {
+        doLast {
+            app.configurations.getByName('releaseRuntimeClasspath').resolvedConfiguration.resolvedArtifacts.each { artifact ->
+                println "LIBRA_LICENSE_ARTIFACT\t${artifact.moduleVersion.id}\t${artifact.file.absolutePath}"
+            }
+        }
+    }
+}

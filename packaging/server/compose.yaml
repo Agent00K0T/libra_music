@@ -1,0 +1,73 @@
+# Пробная установка: доступ только локально; перед сетевым использованием нужен HTTPS-прокси.
+services:
+  navidrome:
+    image: ${LIBRA_NAVIDROME_IMAGE:-docker.io/deluan/navidrome:0.65.0}
+    user: "${LIBRA_UID:-1000}:${LIBRA_GID:-1000}"
+    userns_mode: "${LIBRA_USERNS_MODE:-host}"
+    restart: unless-stopped
+    environment:
+      ND_CONFIGFILE: /data/navidrome.toml
+    volumes:
+      - type: bind
+        source: ${LIBRA_STORAGE_DIR:?Укажите общий каталог хранилища}/music
+        target: /music
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${LIBRA_NAVIDROME_DATA_DIR:?Укажите папку данных Navidrome}
+        target: /data
+        bind:
+          create_host_path: false
+    ports:
+      - "127.0.0.1:${LIBRA_NAVIDROME_PORT:-4533}:4533"
+    security_opt:
+      - no-new-privileges:true
+  libra-core:
+    image: ${LIBRA_SERVER_IMAGE:-localhost/libra-core:test}
+    user: "${LIBRA_UID:-1000}:${LIBRA_GID:-1000}"
+    userns_mode: "${LIBRA_USERNS_MODE:-host}"
+    restart: unless-stopped
+    depends_on:
+      - navidrome
+    environment:
+      LIBRA_NAVIDROME_URL: http://navidrome:4533
+      LIBRA_NAVIDROME_MUSIC_ROOT: /music
+      LIBRA_LIBRARY_DIR: /storage/music
+      LIBRA_DATA_DIR: /data
+      LIBRA_TRASH_DIR: /storage/trash
+      LIBRA_UPLOAD_DIR: /upload
+      LIBRA_STORAGE_LAYOUT: id
+      LIBRA_TIMEZONE: Europe/Moscow
+      # Плагин Apple Music уже в образе; свои пакеты кладутся в папку плагинов данных
+      # и подключаются указанием LIBRA_PLUGIN_DIR и LIBRA_SERVER_PLUGINS.
+      LIBRA_PLUGIN_DIR: ${LIBRA_PLUGIN_DIR:-/opt/libra/plugins}
+      LIBRA_SERVER_PLUGINS: ${LIBRA_SERVER_PLUGINS:-apple}
+      LIBRA_LINK_DOWNLOADS_ENABLED: ${LIBRA_LINK_DOWNLOADS_ENABLED:-false}
+      LIBRA_MUSICDL_URL: ${LIBRA_MUSICDL_URL:-http://127.0.0.1:8830}
+      LIBRA_MUSICDL_TOKEN: ${LIBRA_MUSICDL_TOKEN:-}
+    volumes:
+      - type: bind
+        source: ${LIBRA_STORAGE_DIR:?Укажите общий каталог хранилища}
+        target: /storage
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${LIBRA_CORE_DATA_DIR:?Укажите папку данных Libra}
+        target: /data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${LIBRA_UPLOAD_DIR:?Укажите папку для загружаемых файлов}
+        target: /upload
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${LIBRA_CORE_DATA_DIR:?Укажите папку данных Libra}/plugins
+        target: /data/plugins
+        bind:
+          create_host_path: false
+    ports:
+      - "127.0.0.1:${LIBRA_CORE_PORT:-4534}:4534"
+    security_opt:
+      - no-new-privileges:true

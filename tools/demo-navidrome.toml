@@ -1,0 +1,19 @@
+MusicFolder = "./demo/library"
+DataFolder = "./demo/navidrome-data"
+Address = "127.0.0.1"
+Port = 4533
+LogLevel = "warn"
+EnableInsightsCollector = false
+# никаких внешних сервисов (Deezer, Last.fm, Spotify…) — ни картинок, ни биографий
+EnableExternalServices = false
+Agents = ""
+
+[Subsonic]
+DefaultReportRealPath = true
+[Scanner]
+Schedule = "0"
+WatcherWait = "5s"
+[Tags.Artist]
+Split = []
+[Tags.AlbumArtist]
+Split = []

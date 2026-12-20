@@ -1,0 +1,17 @@
+// Отчёт по зависимостям клиентов через Gradle License Report (Apache-2.0).
+// https://github.com/jk1/Gradle-License-Report
+initscript {
+    repositories { gradlePluginPortal() }
+    dependencies {
+        classpath 'com.github.jk1.dependency-license-report:com.github.jk1.dependency-license-report.gradle.plugin:3.1.6'
+    }
+}
+
+gradle.beforeProject { project ->
+    if (project.path == ':composeApp') {
+        project.pluginManager.apply(com.github.jk1.license.LicenseReportPlugin)
+        def report = project.extensions.getByName('licenseReport')
+        report.configurations = ['releaseRuntimeClasspath', 'desktopRuntimeClasspath']
+        report.projects = [project]
+    }
+}

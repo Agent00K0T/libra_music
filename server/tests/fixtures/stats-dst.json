@@ -1,0 +1,641 @@
+{
+  "now": 1541340000000,
+  "periods": {
+    "today": {
+      "period": "today",
+      "from": 1541300400000,
+      "to": 1541340000000,
+      "minutes": 0.8,
+      "plays": 1,
+      "tracks_started": 1,
+      "unique_tracks": 1,
+      "unique_artists": 1,
+      "unique_albums": 1,
+      "streak_days": 1,
+      "best_streak_days": 1,
+      "top_artist": {
+        "id": "id",
+        "name": "A",
+        "plays": 1,
+        "minutes": 0.8
+      },
+      "top_tracks": [
+        {
+          "id": "a",
+          "title": "Song",
+          "artists": [
+            "A"
+          ],
+          "album": "Album",
+          "album_id": "a",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_albums": [
+        {
+          "id": "a",
+          "title": "Album",
+          "artist": "Artist",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists_by_time": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "by_hour_minutes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_day_minutes": {
+        "2018-11-04": 0.8
+      },
+      "previous_minutes": 0.0,
+      "change_percent": null,
+      "heatmap": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "heatmap_slots": [
+        "Ночь",
+        "Рассвет",
+        "Утро",
+        "День",
+        "Вечер",
+        "Поздно"
+      ],
+      "sessions": {
+        "count": 1,
+        "avg_minutes": 0.8,
+        "longest_minutes": 0.8
+      }
+    },
+    "week": {
+      "period": "week",
+      "from": 1540782000000,
+      "to": 1541340000000,
+      "minutes": 0.8,
+      "plays": 1,
+      "tracks_started": 1,
+      "unique_tracks": 1,
+      "unique_artists": 1,
+      "unique_albums": 1,
+      "streak_days": 1,
+      "best_streak_days": 1,
+      "top_artist": {
+        "id": "id",
+        "name": "A",
+        "plays": 1,
+        "minutes": 0.8
+      },
+      "top_tracks": [
+        {
+          "id": "a",
+          "title": "Song",
+          "artists": [
+            "A"
+          ],
+          "album": "Album",
+          "album_id": "a",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_albums": [
+        {
+          "id": "a",
+          "title": "Album",
+          "artist": "Artist",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists_by_time": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "by_hour_minutes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_day_minutes": {
+        "2018-11-04": 0.8
+      },
+      "previous_minutes": 0.0,
+      "change_percent": null,
+      "heatmap": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "heatmap_slots": [
+        "Ночь",
+        "Рассвет",
+        "Утро",
+        "День",
+        "Вечер",
+        "Поздно"
+      ],
+      "sessions": {
+        "count": 1,
+        "avg_minutes": 0.8,
+        "longest_minutes": 0.8
+      }
+    },
+    "month": {
+      "period": "month",
+      "from": 1541041200000,
+      "to": 1541340000000,
+      "minutes": 0.8,
+      "plays": 1,
+      "tracks_started": 1,
+      "unique_tracks": 1,
+      "unique_artists": 1,
+      "unique_albums": 1,
+      "streak_days": 1,
+      "best_streak_days": 1,
+      "top_artist": {
+        "id": "id",
+        "name": "A",
+        "plays": 1,
+        "minutes": 0.8
+      },
+      "top_tracks": [
+        {
+          "id": "a",
+          "title": "Song",
+          "artists": [
+            "A"
+          ],
+          "album": "Album",
+          "album_id": "a",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_albums": [
+        {
+          "id": "a",
+          "title": "Album",
+          "artist": "Artist",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists_by_time": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "by_hour_minutes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_day_minutes": {
+        "2018-11-04": 0.8
+      },
+      "previous_minutes": 0.0,
+      "change_percent": null,
+      "heatmap": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "heatmap_slots": [
+        "Ночь",
+        "Рассвет",
+        "Утро",
+        "День",
+        "Вечер",
+        "Поздно"
+      ],
+      "sessions": {
+        "count": 1,
+        "avg_minutes": 0.8,
+        "longest_minutes": 0.8
+      }
+    },
+    "all": {
+      "period": "all",
+      "from": null,
+      "to": 1541340000000,
+      "minutes": 0.8,
+      "plays": 1,
+      "tracks_started": 1,
+      "unique_tracks": 1,
+      "unique_artists": 1,
+      "unique_albums": 1,
+      "streak_days": 1,
+      "best_streak_days": 1,
+      "top_artist": {
+        "id": "id",
+        "name": "A",
+        "plays": 1,
+        "minutes": 0.8
+      },
+      "top_tracks": [
+        {
+          "id": "a",
+          "title": "Song",
+          "artists": [
+            "A"
+          ],
+          "album": "Album",
+          "album_id": "a",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_albums": [
+        {
+          "id": "a",
+          "title": "Album",
+          "artist": "Artist",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "top_artists_by_time": [
+        {
+          "id": "id",
+          "name": "A",
+          "plays": 1,
+          "minutes": 0.8
+        }
+      ],
+      "by_hour_minutes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_day_minutes": {
+        "2018-11-04": 0.8
+      },
+      "previous_minutes": null,
+      "change_percent": null,
+      "heatmap": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "heatmap_slots": [
+        "Ночь",
+        "Рассвет",
+        "Утро",
+        "День",
+        "Вечер",
+        "Поздно"
+      ],
+      "sessions": {
+        "count": 1,
+        "avg_minutes": 0.8,
+        "longest_minutes": 0.8
+      }
+    }
+  }
+}

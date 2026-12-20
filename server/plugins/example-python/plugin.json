@@ -1,0 +1,9 @@
+{
+  "id": "example-python",
+  "type": "server",
+  "protocol": 1,
+  "server": {
+    "command": ["python3", "plugin.py"],
+    "capabilities": ["echo"]
+  }
+}

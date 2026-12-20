@@ -1,0 +1,16 @@
+{
+    # Выбранный пользователем центр сертификации.
+    acme_ca https://acme-v02.api.letsencrypt.org/directory
+}
+
+{$LIBRA_PUBLIC_DOMAIN} {
+    handle /api/* {
+        reverse_proxy libra-core:4534
+    }
+    handle /rest/* {
+        reverse_proxy navidrome:4533
+    }
+    handle {
+        respond 404
+    }
+}

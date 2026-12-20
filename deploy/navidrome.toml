@@ -1,0 +1,31 @@
+# Конфиг Navidrome для Libra Music (кладётся в /srv/libra/navidrome/navidrome.toml)
+MusicFolder = "/music"
+DataFolder = "/data"
+Address = "0.0.0.0"
+Port = 4533
+BaseUrl = ""
+LogLevel = "info"
+# дату не учитываем: иначе треки одного альбома с разными датами (пре-релизы) становятся разными альбомами
+PID.Album = "musicbrainz_albumid|albumartistid,album,albumversion"
+EnableInsightsCollector = false
+# внешние сервисы Navidrome не опрашивает (решение: никаких автозапросов метаданных/обложек)
+LastFM.Enabled = false
+Spotify.ID = ""
+ListenBrainz.Enabled = false
+EnableExternalServices = false
+# libra-core находит файл трека по реальному пути
+# никаких внешних сервисов (Deezer, Last.fm, Spotify…) — ни картинок, ни биографий
+Agents = ""
+
+[Subsonic]
+DefaultReportRealPath = true
+[Scanner]
+# без периодического опроса: Navidrome сам следит за папкой (inotify), libra-core дёргает startScan
+Schedule = "0"
+WatcherWait = "10s"
+ScanOnStartup = true
+# исполнителей не делим по знакам — делим заранее в мульти-тег ARTISTS (с исключениями)
+[Tags.Artist]
+Split = []
+[Tags.AlbumArtist]
+Split = []

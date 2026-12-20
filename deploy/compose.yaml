@@ -1,0 +1,24 @@
+# Пример Navidrome (Docker). Перед запуском задайте пути и подготовьте navidrome.toml в папке данных.
+# Порты только на 127.0.0.1 — наружу смотрит nginx.
+services:
+  navidrome:
+    image: deluan/navidrome:0.65.0
+    container_name: libra-navidrome
+    user: "${LIBRA_UID:-1000}:${LIBRA_GID:-1000}"
+    # Управление запуском и проверкой монтирования настраивает администратор.
+    restart: "no"
+    ports:
+      - "127.0.0.1:4533:4533"
+    environment:
+      ND_CONFIGFILE: /data/navidrome.toml
+    volumes:
+      # Существующий каталог обязателен: иначе контейнер не запустится.
+      - type: bind
+        source: ${LIBRA_LIBRARY_DIR:?Set LIBRA_LIBRARY_DIR to the music folder}
+        target: /music
+        read_only: true
+        bind:
+          create_host_path: false
+      - "${LIBRA_NAVIDROME_DATA_DIR:?Set LIBRA_NAVIDROME_DATA_DIR to the Navidrome data folder}:/data"
+    security_opt:
+      - no-new-privileges:true

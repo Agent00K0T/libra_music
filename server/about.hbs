@@ -1,0 +1,14 @@
+Rust dependency license report, generated with cargo-about.
+This report is preliminary: check NOTICE files and LLVM exception separately.
+
+{{#each licenses}}
+===============================================================================
+{{name}} ({{id}})
+Used by:
+{{#each used_by}}
+- {{crate.name}} {{crate.version}}: {{crate.license}}
+{{/each}}
+
+{{{text}}}
+
+{{/each}}

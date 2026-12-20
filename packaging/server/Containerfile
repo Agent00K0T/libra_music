@@ -1,0 +1,19 @@
+# Пробная сборка: окончательная проверка лицензий и состава ещё необходима.
+FROM docker.io/library/rust:1.100-slim-bookworm AS build
+WORKDIR /work
+COPY server/Cargo.toml server/Cargo.lock ./
+COPY server/src ./src
+RUN cargo build --release --locked --bin libra-server --bin libra-apple-plugin
+
+FROM docker.io/library/debian:bookworm-slim AS runtime
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg p7zip-full ca-certificates && rm -rf /var/lib/apt/lists/* \
+ && groupadd -g 10001 libra && useradd --uid 10001 --gid 10001 --no-create-home --shell /usr/sbin/nologin libra \
+ && mkdir -p /data /music /trash /upload /opt/libra/plugins/apple && chown -R 10001:10001 /data /music /trash /upload
+COPY --from=build /work/target/release/libra-server /usr/local/bin/libra-server
+COPY --from=build /work/target/release/libra-apple-plugin /opt/libra/plugins/apple/libra-apple-plugin
+COPY server/plugins/apple/plugin.json /opt/libra/plugins/apple/plugin.json
+COPY server/THIRD_PARTY_LICENSES.md server/THIRD_PARTY_LICENSES.txt /usr/share/doc/libra-server/
+ENV LIBRA_HOST=0.0.0.0 LIBRA_PORT=4534 LIBRA_LIBRARY_DIR=/music LIBRA_DATA_DIR=/data LIBRA_TRASH_DIR=/trash LIBRA_UPLOAD_DIR=/upload LIBRA_STORAGE_LAYOUT=id LIBRA_TIMEZONE=Europe/Moscow LIBRA_PLUGIN_DIR=/opt/libra/plugins LIBRA_SERVER_PLUGINS=apple
+USER 10001:10001
+EXPOSE 4534
+CMD ["libra-server"]

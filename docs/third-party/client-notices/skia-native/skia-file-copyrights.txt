@@ -1,0 +1,59 @@
+Copyright notices found in Skia source files referenced by the build.
+These notices supplement the Skia BSD license; the list may include files not linked into the final binary.
+
+Copyright (c) 2014 Google Inc.
+Copyright (C) 2014 Google Inc. All rights reserved.
+Copyright (c) 2014-2016 The Khronos Group Inc.
+Copyright 2005 The Android Open Source Project
+Copyright 2006 The Android Open Source Project
+Copyright 2006-2012 The Android Open Source Project
+Copyright 2007 The Android Open Source Project
+Copyright 2008 Google Inc.
+Copyright 2008 The Android Open Source Project
+Copyright 2009 The Android Open Source Project
+Copyright 2009-2015 Google Inc.
+Copyright 2010 Google Inc.
+Copyright 2010 The Android Open Source Project
+Copyright 2011 Google Inc.
+Copyright 2011 The Android Open Source Project
+Copyright 2012 Google Inc.
+Copyright 2012 Google LLC
+Copyright 2012 Mozilla Foundation
+Copyright 2012 The Android Open Source Project
+Copyright 2013 Google Inc.
+Copyright 2013 The Android Open Source Project
+Copyright 2014 Google Inc.
+Copyright 2014 The Android Open Source Project
+Copyright 2015 Google Inc.
+Copyright 2015 The Android Open Source Project
+Copyright 2015 The Chromium Authors. All rights reserved.
+Copyright 2016 Google Inc.
+Copyright 2016 The Android Open Source Project
+Copyright 2017 ARM Ltd.
+Copyright 2017 Google Inc.
+Copyright 2018 Google Inc.
+Copyright 2018 Google LLC
+Copyright 2018 Google LLC.
+Copyright 2018 The Android Open Source Project
+Copyright 2018 The Chromium Authors. All rights reserved.
+Copyright 2019 Google Inc.
+Copyright 2019 Google LLC
+Copyright 2019 Google LLC.
+Copyright 2019 The Android Open Source Project
+Copyright 2020 Google Inc.
+Copyright 2020 Google LLC
+Copyright 2020 Google LLC.
+Copyright 2021 Google Inc.
+Copyright 2021 Google LLC
+Copyright 2021 Google LLC.
+Copyright 2022 Google Inc.
+Copyright 2022 Google LLC
+Copyright 2022 Google LLC.
+Copyright 2023 Google Inc.
+Copyright 2023 Google LLC
+Copyright 2023 Google LLC.
+Copyright 2023 Google, LLC
+Copyright 2023 The Android Open Source Project
+Copyright 2024 Google Inc.
+Copyright 2024 Google LLC
+Copyright 2024 Google LLC.

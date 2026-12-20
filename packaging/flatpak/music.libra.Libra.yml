@@ -1,0 +1,82 @@
+id: music.libra.Libra
+runtime: org.gnome.Platform
+runtime-version: '49'
+sdk: org.gnome.Sdk
+command: libra-music
+finish-args:
+  - --share=network
+  - --socket=wayland
+  - --socket=x11
+  - --socket=pulseaudio
+  - --device=dri
+  - --filesystem=xdg-download:rw
+  - --own-name=org.mpris.MediaPlayer2.libra_music
+modules:
+  # Zenity: https://gitlab.gnome.org/GNOME/zenity (LGPL-2.1-or-later); архив и checksum GNOME.
+  - name: zenity
+    buildsystem: meson
+    sources:
+      - type: archive
+        url: https://download.gnome.org/sources/zenity/4.2/zenity-4.2.2.tar.xz
+        sha256: 019186a996096ef4fc356e21577b5673f5baa3a29ac8e3d608b753371c18018d
+  # wl-clipboard: https://github.com/bugaevc/wl-clipboard (GPL-3.0-or-later).
+  - name: wl-clipboard
+    buildsystem: meson
+    config-opts:
+      - -Dfishcompletiondir=no
+    sources:
+      - type: git
+        url: https://github.com/bugaevc/wl-clipboard.git
+        tag: v2.3.0
+        commit: 67a7b937895bceec1ae5ccebb10216f63f70ca1b
+  - name: libra-music
+    buildsystem: simple
+    # Сохраняем проверенные нативные библиотеки и их контрольные суммы.
+    build-options:
+      no-debuginfo: true
+    build-commands:
+      - install -d /app/lib/libra-music
+      - cp -a libra-music/. /app/lib/libra-music/
+      - install -Dm755 launch.sh /app/bin/libra-music
+      - install -Dm644 music.libra.Libra.desktop /app/share/applications/music.libra.Libra.desktop
+      - install -Dm644 libra-music.svg /app/share/icons/hicolor/scalable/apps/music.libra.Libra.svg
+      - install -Dm644 LIBRA-LICENSE /app/share/licenses/music.libra.Libra/LIBRA-LICENSE
+      - install -Dm644 CLIENT-NOTICES.txt /app/share/licenses/music.libra.Libra/THIRD-PARTY-NOTICES.txt
+      - install -Dm644 noctalia-LICENSE /app/share/licenses/music.libra.Libra/noctalia-LICENSE
+      - install -Dm644 LGPL-3.0.txt /app/share/licenses/music.libra.Libra/LGPL-3.0.txt
+      - install -Dm644 GPL-3.0.txt /app/share/licenses/music.libra.Libra/GPL-3.0.txt
+      - install -Dm644 GFDL-1.1.txt /app/share/licenses/music.libra.Libra/GFDL-1.1.txt
+      - cp -a client-notices /app/share/licenses/music.libra.Libra/
+      - cp -a dependency-report /app/share/licenses/music.libra.Libra/
+      - install -Dm644 Apache-2.0.txt /app/share/licenses/music.libra.Libra/Apache-2.0.txt
+    sources:
+      - type: dir
+        path: ../../client/composeApp/build/compose/binaries/main/app/libra-music
+        dest: libra-music
+      - type: file
+        path: launch.sh
+      - type: file
+        path: music.libra.Libra.desktop
+      - type: file
+        path: ../../client/composeApp/src/desktopMain/resources/libra-music.svg
+      - type: file
+        path: ../../LICENSE
+        dest-filename: LIBRA-LICENSE
+      - type: file
+        path: ../../docs/third-party/CLIENT-NOTICES.txt
+      - type: file
+        path: ../../docs/third-party/noctalia-LICENSE
+      - type: file
+        path: ../../docs/third-party/LGPL-3.0.txt
+      - type: file
+        path: ../../docs/third-party/GPL-3.0.txt
+      - type: file
+        path: ../../docs/third-party/GFDL-1.1.txt
+      - type: dir
+        path: ../../docs/third-party/client-notices
+        dest: client-notices
+      - type: file
+        path: ../../docs/third-party/Apache-2.0.txt
+      - type: dir
+        path: ../../client/composeApp/build/reports/dependency-license
+        dest: dependency-report

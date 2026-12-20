@@ -1,0 +1,46 @@
+{
+  "id": "simple-plugin",
+  "name": "Пример плагина",
+  "version": "1.0.0",
+  "description": "Показывает структуру плагина, свой значок, права, настройки и события",
+  "icon": "icon.svg",
+  "type": "server",
+  "protocol": 1,
+  "permissions": ["library.read", "ui.menu", "events"],
+  "events": ["track.changed", "album.added"],
+  "settings": [
+    {
+      "key": "enabled_greeting",
+      "label": "Показывать приветствие",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "mode",
+      "label": "Режим работы",
+      "type": "select",
+      "default": "Обычный",
+      "options": ["Обычный", "Тихий", "Подробный"]
+    },
+    {
+      "key": "custom_text",
+      "label": "Свой текст",
+      "type": "text",
+      "default": "Привет от simple-plugin!"
+    }
+  ],
+  "ui": {
+    "menu_items": [
+      {
+        "id": "hello_track",
+        "target": "track",
+        "label": "Привет от simple-plugin",
+        "method": "ping"
+      }
+    ]
+  },
+  "server": {
+    "command": ["python3", "plugin.py"],
+    "capabilities": ["ping"]
+  }
+}

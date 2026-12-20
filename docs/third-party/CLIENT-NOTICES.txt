@@ -1,0 +1,44 @@
+Libra Music — third-party notices / уведомления о сторонних компонентах
+
+Libra Music's own code is distributed under the MIT license; see LIBRA-LICENSE.
+Third-party components retain their own licenses and copyright notices. The
+included dependency-license report lists the resolved Android and desktop
+configurations together. It may contain build or other-platform dependencies;
+it is not a precise list of the contents of either individual package.
+
+This distribution includes software licensed under Apache License 2.0. Its
+license text is included as Apache-2.0.txt. Individual notices supplied with
+artifacts are retained in the dependency-license report. Additional notices
+for Colormath, MaterialKolor, SLF4J and the Noctalia-derived spectrum smoothing
+are included.
+The upstream NOTICE files for kotlinx-io 0.8.0, kotlinx.coroutines 1.10.2,
+kotlinx.serialization 1.9.0, and Skiko 0.9.22.2 are also included; Skiko
+applies only to the desktop configuration.
+OkHttp 5.2.1 includes a transformed Public Suffix List under MPL-2.0. Its
+exact source list, license and further details are in client-notices/okhttp-psl/.
+JNA offers Apache-2.0 OR LGPL-2.1-or-later; this distribution chooses Apache-2.0
+for JNA. See its included META-INF/LICENSE for the upstream dual-license notice.
+
+The Linux desktop application uses gst1-java-core 1.4.0, copyright its
+contributors, under GNU LGPL version 3 only; see
+client-notices/gst1-java-core-COPYRIGHT.txt for notices from its source files. The LGPL and GNU GPL version 3
+texts accompany the Linux package. The corresponding source archive and
+instructions for running an interface-compatible modified library accompany
+the Linux release. The Android app does not use this desktop-only library.
+Other separately installed Flatpak runtimes have their own licensing notices.
+
+The Linux Flatpak also includes the Zenity manual, licensed under the GNU Free
+Documentation License version 1.1 or later. See GFDL-1.1.txt and the manual's
+share/help/C/zenity/legal.xml and individual pages for its license and credits.
+
+Individual component licenses, notices, and corresponding-source obligations
+continue to apply. This notice does not replace those texts or identify all
+transitive dependencies. See the release inventory and the contents of the
+actual package for more information.
+
+The Linux Skiko native library contains Skia and third-party native code.
+The notices are in client-notices/skia-native/. Portions of this software are
+copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved.
+The native Linux library also contains a C++ runtime. The GCC Runtime Library
+Exception 3.1 and GPL version 3 texts accompany this distribution; see
+client-notices/skia-native/README.md and the component source archive.

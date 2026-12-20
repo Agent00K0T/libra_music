@@ -1,0 +1,52 @@
+Copyright notices from gst1-java-core 1.4.0 source files
+https://github.com/gstreamer-java/gst1-java-core
+
+Copyright (C) 1999,2000 Erik Walthinsen <omega@cse.ogi.edu>
+Copyright (C) 2000 Erik Walthinsen <omega@cse.ogi.edu>
+Copyright (C) 2003 Benjamin Otte
+Copyright (C) 2003 David A. Schleef <ds@schleef.org>
+Copyright (C) 2003 Ronald Bultje <rbultje@ronald.bitfreak.net>
+Copyright (C) 2004 Wim Taymans <wim@fluendo.com>
+Copyright (C) 2007 David Schleef <ds@schleef.org>
+Copyright (C) 2007 Wayne Meissner
+Copyright (c) 2007 Wayne Meissner
+Copyright (c) 2007, 2008 Wayne Meissner
+Copyright (C) 2007, 2008 Wayne Meissner
+Copyright (c) 2007,2008 Wayne Meissner
+Copyright (c) 2008 Andres Colubri
+Copyright (C) 2008 Wayne Meissner
+Copyright (c) 2008 Wayne Meissner
+Copyright (c) 2009 Andres Colubri
+Copyright (c) 2009 Levente Farkas
+Copyright (C) 2009 Levente Farkas
+Copyright (C) 2009 Levente Farkas <lfarkas@lfarkas.org>
+Copyright (C) 2009 Tamas Korodi <kotyo@zamba.fm>
+Copyright (c) 2009 Tamas Korodi <kotyo@zamba.fm>
+Copyright (c) 2009 Wayne Meissner
+Copyright (c) 2010 David Hoyt <dhoyt@hoytsoft.org>
+Copyright (c) 2010 DHoyt <david.g.hoyt@gmail.com>
+Copyright (c) 2010 Levente Farkas
+Copyright (C) 2013 Olivier Crete <olivier.crete@collabora.com>
+Copyright (C) 2014 Claus Holst <claus@b-team.dk>
+Copyright (C) 2014 Tom Greenwood <tgreenwood@cafex.com>
+Copyright (c) 2014 Tom Greenwood <tgreenwood@cafex.com>
+Copyright (c) 2015 Andres Colubri <andres.colubri@gmail.com>
+Copyright (c) 2015 Neil C Smith
+Copyright (c) 2016 Christophe Lafolet
+Copyright (c) 2016 Isaac Raño Jares
+Copyright (c) 2016 Neil C Smith
+Copyright (c) 2017 Neil C Smith
+Copyright (C) 2018 Antonio Morales
+Copyright (c) 2018 Antonio Morales
+Copyright (c) 2018 Ingo Randalf
+Copyright (c) 2018 Vinicius Tona
+Copyright (c) 2019 Christophe Lafolet
+Copyright (C) 2019 Neil C Smith
+Copyright (c) 2019 Neil c Smith
+Copyright (c) 2019 Neil C Smith
+Copyright (c) 2020 Christophe Lafolet
+Copyright (C) 2020 Neil C Smith
+Copyright (c) 2020 Neil C Smith
+Copyright (c) 2020 Petr Lastovka
+Copyright (c) 2021 Neil C Smith
+Copyright (C) <2003> David A. Schleef <ds@schleef.org>

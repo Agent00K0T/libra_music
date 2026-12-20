@@ -1,0 +1,7 @@
+OkHttp 5.2.1 includes a transformed copy of the Public Suffix List.
+The list is licensed under the Mozilla Public License 2.0; see MPL-2.0.txt.
+The exact source list is supplied as public_suffix_list.dat alongside this
+notice. It is also available in the OkHttp source tree at:
+https://github.com/square/okhttp/blob/parent-5.2.1/okhttp/src/jvmTest/resources/okhttp3/internal/publicsuffix/public_suffix_list.dat
+The Apache-2.0-licensed generator is available at:
+https://github.com/square/okhttp/blob/parent-5.2.1/okhttp/src/jvmTest/kotlin/okhttp3/internal/publicsuffix/PublicSuffixListGenerator.kt

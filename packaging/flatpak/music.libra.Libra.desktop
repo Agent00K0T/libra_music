@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Libra Music
+Comment=Your music on your own server
+Comment[ru]=Своя музыка со своего сервера
+Exec=libra-music
+Icon=music.libra.Libra
+Categories=AudioVideo;Audio;Player;
+StartupWMClass=libra-music
