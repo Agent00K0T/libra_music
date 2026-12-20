@@ -16,6 +16,9 @@
 </div>
 
 <p align="center">
+  <img src=".github/images/desktop-3.png" alt="Libra Music desktop artist page" width="700">
+</p>
+<p align="center">
   <img src=".github/images/desktop.png" alt="Libra Music player" width="320">
   &nbsp;&nbsp;
   <img src=".github/images/desktop-2.png" alt="Libra Music favorites" width="320">
